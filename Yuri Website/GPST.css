@@ -1,0 +1,154 @@
+.body{
+  background-color: #b786e0;
+}
+.header-container {
+  background: #fe89d8;
+  font-family: 'Arial', sans-serif;
+  padding: 0.5em;
+  margin: 0em;
+  text-align: center;
+  align-items: center;}
+
+.header-container a{
+  margin: 0;
+  color:#2B163F;
+  width:100%;
+  padding: 0.5em;
+  font-size:3em;
+  text-align: center;}
+
+#difmanga{
+  background: #da88dc;
+  display: grid;
+  grid-template-columns: repeat(2, 1fr);
+}
+
+#difmanga p{
+  text-align: center;
+  font-size: 1.5em;
+  padding:1em;
+  padding-top: 0em;
+  color: #2B163F;
+}
+
+.typecard{
+  background: #b786e0;
+  margin: 1em;
+  padding: 1em;
+  border-radius: 10px;
+  text-align: center;
+}
+
+.typecard a{
+  color: #2B163F;
+  text-decoration: none;
+}
+
+.typecard button{
+  background: #b786e0;
+  border: none;
+  padding: 0.5em 1em;
+  font-size: 2.2em;
+  cursor: pointer;
+  border-radius: 5px;
+  font-weight: bold;
+}
+
+/* Other list */
+#other ul li{
+  background: #b786e0;
+  margin: 1em;
+  padding: 1em;
+  border-radius: 10px;
+  list-style-type: none;
+  display: flex;
+  flex-direction: column;
+  gap: 1em;
+}
+
+#other ul img{
+  width: 200px;
+  height: 300px;
+  border-radius: 10px;
+}
+
+#other ul details summary{
+  margin: 0.5em;
+  font-size: 1.5em;
+  cursor: pointer;
+}
+
+#yuri ul li{
+  background: #b786e0;
+  margin: 1em;
+  padding: 1em;
+  border-radius: 10px;
+  list-style-type: none;
+  display: flex;
+  flex-direction: column;
+  gap: 1em;
+}
+
+#yuri ul img{
+  width: 200px;
+  height: 300px;
+  border-radius: 10px;
+}
+
+#yuri ul details summary{
+  margin: 0.5em;
+  font-size: 1.5em;
+  cursor: pointer;
+}
+
+.details-content {
+  display: flex;
+  flex-direction: row;
+  justify-content: center;
+  align-items: flex-start;
+  flex-wrap: wrap;
+  gap: 5em;
+}
+
+.manga {
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  width: 150px;
+  text-align: center;
+}
+
+.unowned {
+  position: relative;
+}
+
+.unowned img {
+  width: 100%;
+  height: 300px;
+  display: block;
+}
+
+.unowned::after {
+  content: "Unowned";
+  position: absolute;
+  inset: 0;
+  color: white;
+  background-color: rgba(128, 128, 128, 0.7);
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  border-radius: 10px;
+}
+
+@media (max-width: 768px) {
+  .details-content {
+    flex-direction: column;
+    align-items: center;
+    gap: 0.5em;
+  }
+
+  .manga {
+    width: 100%;
+    max-width: 300px;
+  }
+}
