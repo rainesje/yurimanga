@@ -142,12 +142,19 @@
 }
 
 @media (max-width: 768px) {
+  #difmanga{
+    display: flex;
+    flex-direction: column;
+  }
+  #yuri ul li{
+    align-items: center;
+  }
   .details-content {
     flex-direction: column;
     align-items: center;
     gap: 0.5em;
   }
-
+  
   .manga {
     width: 100%;
     max-width: 300px;
