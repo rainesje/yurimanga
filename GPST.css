@@ -19,8 +19,8 @@
 
 #difmanga{
   background: #da88dc;
-  display: grid;
-  grid-template-columns: repeat(2, 1fr);
+  display: flex;
+  flex-direction: column;
 }
 
 #difmanga p{
@@ -142,10 +142,6 @@
 }
 
 @media (max-width: 768px) {
-  #difmanga{
-    display: flex;
-    flex-direction: column;
-  }
   #yuri ul li{
     align-items: center;
   }
